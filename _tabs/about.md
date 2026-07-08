@@ -31,4 +31,5 @@ Thesis:
 **Architect** | Aug 2019 – Aug 2023<br>
 - Managed multiple architectural projects, from concept design to construction phases. Delivered energy-efficient design solutions and ensured cross-disciplinary coordination.
 
-
+### Academic Service
+Peer Reviewer, International Journal of Architectural Heritage (IJAH) 2026
