@@ -5,7 +5,7 @@ permalink: /
 ---
 > Architecture × Urban Renewal × Social Action
 
-Hello, I’m Yee Hsu (Yi Xu). This website is a collection of my works and ongoing initiatives: architectural and urban regeneration projects, research on age-friendly and cognitive-supportive spaces, as well as my ongoing animal rescue efforts.</br>
+Hello, I’m Yee Hsu (Yi Xu). This website is a collection of my works and ongoing initiatives: architectural and urban regeneration projects, research on age-friendly and cognitive-supportive spaces, as well as my ongoing animal rescue efforts.
 你好，我是 **Yee Hsu (Yi Xu)**。这里是我的作品与行动的集合：建筑与城市更新项目、适老化与认知友好空间研究，以及我正在进行的动物救助工作。
 
 - Explore **Portfolio**: Selected projects and highlights from my professional practice in China
