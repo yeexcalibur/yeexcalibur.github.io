@@ -3,25 +3,23 @@ layout: yee-page
 title: Home
 permalink: /
 ---
-> Architecture × Urban Renewal × Social Action
+> Architectural Practice × Research × Social Action
 
-Hello, I’m **Yee Hsu (Yi Xu)**. This website is a collection of my works and ongoing initiatives: architectural and urban regeneration projects, research on age-friendly and cognitive-supportive spaces, as well as my ongoing animal rescue efforts.
-你好，我是 **Yee Hsu (Yi Xu)**。这里是我的作品与行动的集合：建筑与城市更新项目、适老化与认知友好空间研究，以及我正在进行的动物救助工作。
+Hello, I’m **Yee Hsu (Yi Xu)**, an architect with over seven years of professional experience and a Master of Building Science from the University of Southern California. My practice spans architectural design, adaptive reuse and interdisciplinary coordination. My research explores how built environments can better accommodate diverse human capabilities and evolving assistive technologies.
 
-- Explore **Portfolio**: Selected projects and highlights from my professional practice in China
-- 进入 **Portfolio** ：国内工作中的精选项目与要点
+你好，我是 **Yee Hsu (Yi Xu)**，一名拥有七年以上职业经验的建筑师，毕业于南加州大学建筑科学硕士专业。我的工作涵盖建筑设计、既有建筑改造及多专业协调，研究则关注建成环境如何更好地适应不同的人的能力、需求以及不断发展的辅助技术。
 
-- Visit **Ongoing**: Long-term personal projects and initiatives beyond my professional work
-- 查看 **Ongoing** ：工作以外进行的人生长期计划
+This website brings together my professional work, research, handwork and continued efforts in animal rescue.
 
-- Browse **Handwork**: A selection of handmade works I have created in various forms
-- 阅读 **Handwork** ：精选我过去做的各类型手工作品
+这里汇集了我的职业实践、研究、手工作品以及持续进行的动物救助行动。
 
-- Click **About**: A brief introduction to my background and experience
-- 点击 **About** ：我个人的简单经历
+- **[Portfolio](/tabs/portfolio/)** — Selected projects from my professional practice / 职业实践中的精选项目
+- **[Research](/tabs/research/)** — Human–environment and human–machine–environment compatibility / 人–环境与人–机–环境兼容性研究
+- **[Ongoing](/tabs/ongoing/)** — Long-term personal initiatives beyond my professional work / 工作之外的长期行动
+- **[Handwork](/tabs/handwork/)** — Selected sketches, models, surveys and full-scale construction / 速写、模型、测绘与实体建造
+- **[About](/tabs/about/)** — Education, professional experience and academic activities / 教育、职业经历与学术活动
 
-<!-- home icon: 居中显示在首页内容下方 -->
+<!-- home icon -->
 <div id="home-icon-wrap" aria-hidden="true">
   <img id="home-icon" src="{{ '/assets/img/favicon.png' | relative_url }}" alt="Yee logo">
 </div>
-
