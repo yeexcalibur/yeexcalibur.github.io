@@ -24,6 +24,10 @@ Pilot renovation shifting from barrier-free basics to **cognitive activation** v
 -	Directed end-to-end consulting assessments and delivered age-inclusive renovation strategies improving user experience.
 
 
+### Related Research / 相关研究
+
+[Explore the post-occupancy research associated with this project / 查看本项目相关使用后研究](/research/wuxi-senior-university/)
+
 ### Gallery / 图集
 <div class="grid">
   <div class="card">

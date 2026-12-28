@@ -2,7 +2,7 @@
 layout: yee-page
 title: Handwork
 icon: fas fa-pen-nib
-order: 3
+order: 4
 permalink: /tabs/handwork/
 ---
 

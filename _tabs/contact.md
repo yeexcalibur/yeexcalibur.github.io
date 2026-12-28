@@ -2,7 +2,7 @@
 layout: yee-page
 title: Contact
 icon: fas fa-envelope
-order: 5
+order: 6
 ---
 
 <h1 class="yee-page-title">
