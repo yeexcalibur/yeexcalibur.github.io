@@ -18,7 +18,7 @@ Through precise positioning and technological innovation, the two types of build
 - 政策与产业协同：纳入政府重点推进项目，助力构建“智慧港口+低碳物流”示范体系，强化枢纽经济的区域引领作用。Recognized as a key government-supported project promoting the “Smart Port + Low-Carbon Logistics” model, reinforcing regional hub economy development.
 
 ### My Job<br>
-### Design + Consulting | Lead deginer
+### Design + Consulting | Lead designer
 - Led overall master planning, spatial organization, architectural design and full-cycle consulting assessment for office, warehouse and yard complexes. 
 - Advanced the 'Smart Port + Low-Carbon Logistics' initiative through BIM integration and energy modeling to achieve sustainability targets.
 
