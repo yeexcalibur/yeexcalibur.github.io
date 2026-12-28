@@ -4,6 +4,7 @@ avatar: /assets/img/avatar3.jpg
 collections:
   tabs:
     output: true
+    sort_by: order
     permalink: /tabs/:title/
   projects:            # ← 新增
     output: true
