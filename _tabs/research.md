@@ -13,36 +13,36 @@ permalink: /tabs/research/
 
 My research considers the compatibility between people and built environments, with a particular interest in existing buildings, diverse human capabilities and emerging assistive technologies. Architectural practice provides the real-world context for this work.
 
-我的研究关注人与建成环境的兼容性，尤其是既有建筑、不同人群的能力与需求，以及辅助技术的发展。建筑实践为研究提供现实情境与问题来源。
+我的研究關注人與建成環境的兼容性，尤其是既有建築、不同群體的能力與需求，以及輔助技術的發展。建築實踐為研究提供現實情境與問題來源。
 
-## Human–Environment Compatibility / 人–环境兼容性
+## Human–Environment Compatibility / 人–環境兼容性
 
 How can existing environments better accommodate the ways people move, perceive, use and interact with space? I approach this question through architectural practice, spatial analysis, user perspectives and post-occupancy evaluation.
 
 ### Selected research & practice-based case studies
 
-- **[Wuxi Senior University Renovation](/research/wuxi-senior-university/)** · 无锡市老年大学改造提升  
+- **[Wuxi Senior University Renovation](/research/wuxi-senior-university/)** · 無錫市老年大學改造提升  
   Post-occupancy research on public spaces, spatial behaviour and wayfinding.
-- **[Town Hospital Redevelopment](/research/hospital-redevelopment/)** · 城镇医院迁址重建  
+- **[Town Hospital Redevelopment](/research/hospital-redevelopment/)** · 城鎮醫院遷址重建  
   Healthcare workflows, user needs and design decisions.
-- **[Primary Healthcare Facility Retrofit](/research/primary-healthcare-retrofit/)** · 基层医疗建筑改造  
+- **[Primary Healthcare Facility Retrofit](/research/primary-healthcare-retrofit/)** · 基層醫療建築改造  
   Adaptive reuse and the constraints of existing environments.
-- **[Disability-related Exhibition Space](/research/disability-exhibition/)** · 残障相关展览空间  
+- **[Disability-related Exhibition Space](/research/disability-exhibition/)** · 殘障相關展覽空間  
   Inclusive design and the relationship between intended use and spatial experience.
 
-案例来自建筑实践；各页面区分实践经验、研究问题和已完成的研究工作，不将正在开展的探索表述为已验证成果。
+案例來自建築實踐；各頁面區分實踐經驗、研究問題和已完成的研究工作，不將正在開展的探索表述為已驗證成果。
 
-## Human–Machine–Environment Compatibility / 人–机–环境兼容性
+## Human–Machine–Environment Compatibility / 人–機–環境兼容性
 
-*Research in progress / 进行中的研究方向*
+*Research in progress / 進行中的研究方向*
 
 Assistive technologies change the relationship between human capabilities and the spaces in which people live, learn, work and receive care. This research direction explores how architecture and assistive systems can be considered together, rather than as independent design problems.
 
-当前探索人、辅助技术与建成环境之间的相互关系，关注不同能力的人群如何借助辅助技术在既有环境中更独立、更安全地活动，以及环境适配与技术选择如何相互影响。
+目前探索人、輔助技術與建成環境之間的相互關係，關注不同能力的人士如何借助輔助技術在既有環境中更獨立、更安全地活動，以及環境適配與技術選擇如何相互影響。
 
-**Areas of interest / 关注方向:** human mobility · assistive technologies · environmental adaptation · accessibility assessment
+**Areas of interest / 關注方向:** human mobility · assistive technologies · environmental adaptation · accessibility assessment
 
-## Publications & Intellectual Property / 学术成果与知识产权
+## Publications & Intellectual Property / 學術成果與知識產權
 
 ### Master's thesis
 

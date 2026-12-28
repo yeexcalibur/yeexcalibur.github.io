@@ -6,7 +6,7 @@ order: 6
 ---
 
 <h1 class="yee-page-title">
-  联系我
+  聯絡我
   <span class="yee-page-title__icon"></span>
 </h1>
 

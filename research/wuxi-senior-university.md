@@ -1,6 +1,6 @@
 ---
 layout: yee-page
-title: "Wuxi Senior University Renovation | 无锡市老年大学改造提升"
+title: "Wuxi Senior University Renovation | 無錫市老年大學改造提升"
 permalink: /research/wuxi-senior-university/
 ---
 
@@ -11,18 +11,18 @@ permalink: /research/wuxi-senior-university/
 
 ![Selected project image of Wuxi Senior University](/assets/portfolio/wuxi/1.png)
 
-## Research focus / 研究关注点
+## Research focus / 研究關注重點
 
 The renovation provides a practice-based setting for exploring how older adults use and navigate public spaces and how spatial design may support participation and social interaction.
 
-本案例关注老年人在公共建筑中的空间使用、寻路与社会交往，以及既有环境的改造如何支持这些活动。
+本案例關注長者在公共建築中的空間使用、尋路與社交，以及既有環境的改造如何支援這些活動。
 
 ## Research approach / 研究方法
 
 Post-occupancy research combines observations of spatial use, user-reported experiences and cognitive mapping to examine the relationship between environmental characteristics and human experience. The aim is to learn from the building in operation and inform future design decisions.
 
-通过使用后评价，结合空间使用行为观察、使用者反馈与心智地图，探讨环境特征与使用体验之间的关系，为后续设计决策提供参考。
+透過使用後評估，結合空間使用行為觀察、使用者意見與心智地圖，探討環境特徵與使用體驗之間的關係，為後續設計決策提供參考。
 
 Detailed research findings and materials are withheld until appropriate for public release.
 
-[View architectural project / 查看建筑实践](/projects/wuxi-senior-university/)
+[View architectural project / 查看建築實踐](/projects/wuxi-senior-university/)

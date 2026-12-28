@@ -1,6 +1,6 @@
 ---
 layout: yee-page
-title: Shanghai Shanmei High-Tech Incubation and Production Base | 上海陕煤高新技术孵化生产基地项目
+title: Shanghai Shanmei High-Tech Incubation and Production Base | 上海陝煤高新技術孵化生產基地項目
 permalink: /projects/sh-hightech/
 ---
 
@@ -14,10 +14,10 @@ The masterplan emphasizes sustainable development, energy efficiency, and spatia
 **Shanghai Municipal Major Project 2023**
 
 ### Highlights
-- 功能复合与产业协同：将办公、研发与生产功能集约布局，形成“研发孵化—中试验证—产业转化”完整链条。The masterplan combines office, R&D, and production zones into a compact, efficient layout, establishing a full “research–pilot–production” innovation chain.
-- 绿色建筑与节能设计：项目严格执行国内《绿色建筑评价标准》要求，洁净实验楼采用节能幕墙系统与自然采光优化设计，建筑性能卓越。In compliance with China’s Green Building Evaluation Standard, the clean-lab buildings adopt energy-saving façades and optimized daylight systems for high-performance operation.
-- 智慧园区规划：通过BIM协同设计与能源模拟技术优化建筑体量及设备配置，提高建筑能效比与维护可控性。BIM coordination and energy simulation technologies enhance spatial efficiency and system reliability.
-- 产业升级示范：作为上海松江区重点推进项目，项目建成后将成为区域高新技术产业发展的示范节点。As a key project in Songjiang District, it serves as a model for sustainable high-tech industrial development and regional innovation.
+- 功能複合與產業協同：將辦公、研發與生產功能集約佈局，形成「研發孵化—中試驗證—產業轉化」完整鏈條。The masterplan combines office, R&D, and production zones into a compact, efficient layout, establishing a full “research–pilot–production” innovation chain.
+- 綠色建築與節能設計：項目嚴格執行國內《綠色建築評價標準》要求，潔淨實驗樓採用節能幕牆系統與自然採光優化設計，建築性能卓越。In compliance with China’s Green Building Evaluation Standard, the clean-lab buildings adopt energy-saving façades and optimized daylight systems for high-performance operation.
+- 智慧園區規劃：透過 BIM 協同設計與能源模擬技術優化建築體量及設備配置，提高建築能效比與維護可控性。BIM coordination and energy simulation technologies enhance spatial efficiency and system reliability.
+- 產業升級示範：作為上海松江區重點推進項目，項目建成後將成為區域高新技術產業發展的示範節點。As a key project in Songjiang District, it serves as a model for sustainable high-tech industrial development and regional innovation.
 
 ### My Job
 ### Lead deginer
@@ -28,7 +28,7 @@ The masterplan emphasizes sustainable development, energy efficiency, and spatia
 
 
 
-### Gallery / 图集
+### Gallery / 圖集
 <div class="grid">
   <div class="card">
     <img src="/assets/portfolio/shanghai/1.jpg" alt="View 1" style="width:100%;border-radius:12px" loading="lazy">

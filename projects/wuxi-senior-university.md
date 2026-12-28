@@ -1,6 +1,6 @@
 ---
 layout: yee-page
-title: Wuxi Senior University Renovation | 无锡市老年大学改造提升
+title: Wuxi Senior University Renovation | 無錫市老年大學改造提升
 permalink: /projects/wuxi-senior-university/
 ---
 
@@ -13,9 +13,9 @@ Pilot renovation shifting from barrier-free basics to **cognitive activation** v
 **Listed among the 2025 People’s Livelihood Projects.**
 
 ### Highlights
-- 门头与立面更新，强化识别与归属感 Renovation of doorways and facades to enhance recognition and a sense of belonging 
-- 公共空间“认知刺激”路径：颜色、地标、材料、社交节点 "Cognitive stimulation" paths in public spaces: color, landmarks, materials, social nodes 
-- 低眩光照明、分区控制、景观环境治理 Low-glare lighting, zoned control, and landscape environment improvement
+- 門頭與立面更新，強化識別與歸屬感 Renovation of doorways and facades to enhance recognition and a sense of belonging 
+- 公共空間「認知刺激」路徑：顏色、地標、材料、社交節點 "Cognitive stimulation" paths in public spaces: color, landmarks, materials, social nodes 
+- 低眩光照明、分區控制、景觀環境治理 Low-glare lighting, zoned control, and landscape environment improvement
 
 ### My Job<br>
 ### Design + Consulting | Project Leader 
@@ -24,11 +24,11 @@ Pilot renovation shifting from barrier-free basics to **cognitive activation** v
 -	Directed end-to-end consulting assessments and delivered age-inclusive renovation strategies improving user experience.
 
 
-### Related Research / 相关研究
+### Related Research / 相關研究
 
-[Explore the post-occupancy research associated with this project / 查看本项目相关使用后研究](/research/wuxi-senior-university/)
+[Explore the post-occupancy research associated with this project / 查看本項目相關使用後研究](/research/wuxi-senior-university/)
 
-### Gallery / 图集
+### Gallery / 圖集
 <div class="grid">
   <div class="card">
     <img src="/assets/portfolio/wuxi/1.png" alt="View 1" style="width:100%;border-radius:12px" loading="lazy">

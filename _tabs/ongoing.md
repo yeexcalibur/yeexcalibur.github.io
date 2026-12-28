@@ -2,16 +2,16 @@
 layout: yee-page
 title: Ongoing
 icon: fas fa-seedling
-order: 3
+order: 5
 ---
 <h1 class="yee-page-title">
-  长期行动
+  長期行動
   <span class="yee-page-title__icon"></span>
 </h1>
 
-### Animal Rescue / 动物记录（部分记录）
+### Animal Rescue / 動物記錄（部分記錄）
 Photographs taken during clinic visits and rescue-centre support are not displayed here, as they may be distressing. This page presents only a small selection of my cat photographs. <br>
-救助站支援记录暂不展示。（以防造成他人创伤）<br>
+救助站支援記錄暫不展示。（以免造成他人創傷）<br>
 
 <div class="handwork-grid-lg">
   <div class="tile-card">

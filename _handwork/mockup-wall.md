@@ -4,10 +4,10 @@ title: 1:1 Wooden pavillion build-up
 permalink: /handwork/mockup-wall/
 ---
 
-### 1:1 Wooden pavillion build-up· 木质亭子· 2013 
+### 1:1 Wooden pavillion build-up· 木質亭子· 2013 
 
 A full-scale test of wooden bonding and joint pavillion detailing, exploring texture, weight, and craft precision.  <br>
-1:1 比例的木质亭子节点实验，关注质感、重量与工艺精度。
+1:1 比例的木質亭子節點實驗，關注質感、重量與工藝精度。
 
 <div class="grid">
   <div class="card"><img src="/assets/handwork/05.png" alt="mockup 1" style="width:100%;border-radius:12px"></div>

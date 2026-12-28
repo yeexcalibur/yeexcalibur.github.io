@@ -2,7 +2,7 @@
 layout: yee-page
 title: Portfolio
 icon: fas fa-folder-open
-order: 1
+order: 3
 ---
 
 <h1 class="yee-page-title">
@@ -18,7 +18,7 @@ order: 1
       </div>
     </a>
     <h3><a href="/projects/wuxi-senior-university/">Wuxi Senior University Renovation</a></h3>
-    <div class="muted">无锡市老年大学改造提升 · 2023–2025</div>
+    <div class="muted">無錫市老年大學改造提升 · 2023–2025</div>
   </div>
 
 <div class="grid">
@@ -29,7 +29,7 @@ order: 1
       </div>
     </a>
     <h3><a href="/projects/industrial-upgrade/">Wuxi Port Customs Supervision Warehouse and Logistics Facility Project</a></h3>
-    <div class="muted">无锡港二类口岸海关监管仓库、物流仓储及集装箱堆场工程· 2024–2026</div>
+    <div class="muted">無錫港二類口岸海關監管倉庫、物流倉儲及集裝箱堆場工程· 2024–2026</div>
   </div>
 
   <div class="grid">
@@ -40,7 +40,7 @@ order: 1
       </div>
     </a>
     <h3><a href="/projects/sh-hightech/">Shanghai Shanmei High-Tech Incubation and Production Base</a></h3>
-    <div class="muted">上海陕煤高新技术孵化生产基地项目· 2022–2023</div>
+    <div class="muted">上海陝煤高新技術孵化生產基地項目· 2022–2023</div>
   </div>
 
   <div class="grid">
@@ -51,6 +51,6 @@ order: 1
       </div>
     </a>
     <h3><a href="/projects/others/">Other Projects</a></h3>
-    <div class="muted">其它项目· 2019–2025</div>
+    <div class="muted">其他項目· 2019–2025</div>
  </div>
 </div>

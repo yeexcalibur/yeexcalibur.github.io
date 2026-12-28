@@ -4,7 +4,7 @@ title: Other projects | Participated in phasedly
 permalink: /projects/others/
 ---
 
-<p>这里摆放我阶段性参与的可公开的部分典型项目：以简明方式记录背景与我在各阶段的参与情况。点击首列图片可查看大图。<br>
+<p>這裏展示我曾分階段參與、可公開的部分代表性項目：以簡明方式記錄背景與我在各階段的參與情況。點擊首欄圖片可查看大圖。<br>
 Listed here are some typical projects I have participated in phasedly that are allowed to be made public, with a simple record of their backgrounds and my involvement in each phase. Click the images in the first column to view larger versions.<br></p>
 
 <div class="op-bleed-right">
@@ -34,7 +34,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Shigu Tianxi Terrace Forward Design with Revit</strong><br>
-        陕西宝鸡·石鼓天玺台正向设计<br>
+        陝西寶雞·石鼓天璽台正向設計<br>
         <span class="op-badge">2019-2020 · Baoji City in Shaanxi Province</span>
       </td>
       <td class="op-center"></td>
@@ -52,7 +52,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Baoji Panlong Sports Park​</strong><br>
-        陕西宝鸡·蟠龙体育公园<br>
+        陝西寶雞·蟠龍體育公園<br>
         <span class="op-badge">2020 · Baoji City in Shaanxi Province</span>
       </td>
       <td class="op-center"></td>
@@ -70,7 +70,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Wuhu Normal University Performing Arts Center and Library</strong><br>
-        芜湖师范演艺中心及图书馆<br>
+        蕪湖師範演藝中心及圖書館<br>
         <span class="op-badge">2020-2021 · Wuhu City in Anhui Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -88,7 +88,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Zhaotong New Airport</strong><br>
-        云南昭通新机场<br>
+        雲南昭通新機場<br>
         <span class="op-badge">2020-2021 · Zhaotong City in Yunnan Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -106,7 +106,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Baoji City Future Complex</strong><br>
-        宝鸡城市未来综合体<br>
+        寶雞城市未來綜合體<br>
         <span class="op-badge">2020-2021 · Baoji City in Shaanxi Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -124,7 +124,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Ulaanbaatar Markta Business Building</strong><br>
-        乌兰巴托马克塔商务大楼<br>
+        烏蘭巴托馬克塔商務大樓<br>
         <span class="op-badge">2020-2021 · Ulaanbaatar in Mongolia</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -142,7 +142,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Fufeng Art Center</strong><br>
-        扶风艺术中心<br>
+        扶風藝術中心<br>
         <span class="op-badge">2021 · Baoji City in Shaanxi Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -160,7 +160,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Baoji Panlong Pre-fabricated Residential Building</strong><br>
-        宝鸡蟠龙装配式住宅<br>
+        寶雞蟠龍裝配式住宅<br>
         <span class="op-badge">2021-2022 · Baoji City in Shaanxi Province</span>
       </td>
       <td class="op-center"></td>
@@ -178,7 +178,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Baosteel-Shanghai University Academy of Fine Arts Student Residence</strong><br>
-        宝钢-上大美术学院宿舍区<br>
+        寶鋼-上大美術學院宿舍區<br>
         <span class="op-badge">2021-2022 · Shanghai</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -196,7 +196,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Mei County Grand Theater</strong><br>
-        眉县大剧院<br>
+        眉縣大劇院<br>
         <span class="op-badge">2022 · Baoji City in Shaanxi Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -214,7 +214,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Wuxi Yangguang Precision Machinery New Plant</strong><br>
-        无锡阳光精机新厂区​<br>
+        無錫陽光精機新廠區​<br>
         <span class="op-badge">2023-2024 · Wuxi City in Jiangsu Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -232,7 +232,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Suyu District Fire Command Center in Suqian</strong><br>
-        宿迁消防指挥中心​<br>
+        宿遷消防指揮中心​<br>
         <span class="op-badge">2024-2025 · Suqian City in Jiangsu Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>
@@ -250,7 +250,7 @@ Listed here are some typical projects I have participated in phasedly that are a
       </td>
       <td>
         <strong>Wuxi Xishan District Renewable Resources Comprehensive Operation Center</strong><br>
-        无锡锡山区再生资源综合作业中心​​<br>
+        無錫錫山區再生資源綜合作業中心​​<br>
         <span class="op-badge">2025 · Wuxi City in Jiangsu Province</span>
       </td>
       <td class="op-center"><span class="op-badge op-yes">✓</span></td>

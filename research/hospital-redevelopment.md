@@ -1,6 +1,6 @@
 ---
 layout: yee-page
-title: "Town Hospital Redevelopment | 城镇医院迁址重建"
+title: "Town Hospital Redevelopment | 城鎮醫院遷址重建"
 permalink: /research/hospital-redevelopment/
 ---
 
@@ -9,13 +9,13 @@ permalink: /research/hospital-redevelopment/
 **Context:** Healthcare architecture, redevelopment  
 **Status:** Practice-based case / research exploration
 
-## Research focus / 研究关注点
+## Research focus / 研究關注重點
 
 Healthcare buildings bring together patients, clinical staff and operational teams whose needs may differ. This case offers an opportunity to explore how those needs are communicated and translated into architectural decisions.
 
-医疗建筑涉及患者、医护人员与运营管理等多类使用者。本案例关注不同需求如何被提出、沟通并转化为建筑设计决策，以及不同主体之间的协调如何影响设计。
+醫療建築涉及患者、醫護人員與營運管理等多類使用者。本案例關注不同需求如何被提出、溝通並轉化為建築設計決策，以及不同主體之間的協調如何影響設計。
 
-## Questions / 研究问题
+## Questions / 研究問題
 
 - How can spatial organisation accommodate differing user needs and workflows?
 - How can design decisions respond to practical constraints without reducing accessibility or usability?

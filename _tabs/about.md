@@ -2,11 +2,11 @@
 layout: yee-page
 title: About
 icon: fas fa-user
-order: 5
+order: 1
 ---
 
 <h1 class="yee-page-title">
-  关于
+  關於
   <span class="yee-page-title__icon"></span>
 </h1>
 
@@ -17,7 +17,7 @@ I am an architect with over seven years of professional experience in China and 
 
 My research interests have developed from building documentation, simulation and rehabilitation to the relationship between human capabilities and the built environment. I currently focus on human–environment compatibility in aging, healthcare and disability-related settings, and am exploring human–machine–environment compatibility in relation to emerging assistive technologies.
 
-我是一名建筑师，也在职业实践之外开展独立研究。我的研究兴趣从建筑记录、模拟与修复逐渐延伸至人与建成环境之间的关系，目前关注老龄化、医疗及残障相关环境中的人–环境兼容性，并进一步探索辅助技术与建成环境之间的协同适配。
+我是一名建築師，也在專業實踐之外開展獨立研究。我的研究興趣從建築記錄、模擬與修復逐漸延伸至人與建成環境之間的關係，目前關注人口老化、醫療及殘障相關環境中的人–環境兼容性，並進一步探索輔助技術與建成環境之間的協同適配。
 
 ### Education
 **University of Southern California (USC)**, Los Angeles, USA (2017-2019)<br>
