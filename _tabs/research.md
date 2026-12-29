@@ -30,7 +30,7 @@ How can existing environments better accommodate the ways people move, perceive,
 - **[Disability-related Exhibition Space](/research/disability-exhibition/)** · 殘障相關展覽空間  
   Inclusive design and the relationship between intended use and spatial experience.
 
-案例來自建築實踐；各頁面區分實踐經驗、研究問題和已完成的研究工作，不將正在開展的探索表述為已驗證成果。
+案例來自建築實踐。
 
 ## Human–Machine–Environment Compatibility / 人–機–環境兼容性
 
