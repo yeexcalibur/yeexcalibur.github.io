@@ -42,6 +42,18 @@ Assistive technologies change the relationship between human capabilities and th
 
 **Areas of interest / 關注方向:** human mobility · assistive technologies · environmental adaptation · accessibility assessment
 
+<a id="speculative-design"></a>
+
+## Speculative Design / 推想設計
+
+Architectural thought experiments that start by changing one assumption about how buildings work.
+
+從改寫一項建築設計的既有前提出發，推演人與空間可能發展出的關係。
+
+**[001 · Home on a USB Drive / 把家裝進 USB 手指](/research/home-on-a-usb-drive/)**  
+What if the building stayed behind, but the home moved with its occupant?  
+假如建築留在原地，家卻可以跟着住客搬走，下一個空間會如何重組？
+
 ## Publications & Intellectual Property / 學術成果與知識產權
 
 ### Master's thesis
