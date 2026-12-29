@@ -69,12 +69,11 @@ The word *soul* refers to a portable record of how a household inhabits space. W
 
 #### Shared memory · Fork, divergence and merge
 
-**Fork.** After ten years together, one of two residents moves out. Both keep a copy of the household routines they agree to share. Each takes their own private settings. The two homes now have a common past.
+**Fork.** After ten years together, one of two residents moves out. The two homes now have a common past.
 
-**Divergence.** Both homes remember a long table by the window where the residents used to have breakfast. Over the next decade, one table grows into a workbench that catches the morning light. The other folds into the wall after breakfast to leave room for exercise. The two copies evolve independently.
+**Divergence.** Over the next decade. The two copies evolve independently.
 
-**Merge.** If the residents live together again, they can compare both versions with the last one they shared. The preference for morning light survives in both. The same patch of floor, however, cannot hold a permanent workbench and remain clear. This is a spatial *merge conflict*. The residents might choose a bench that slides along the window, or keep the two routines in separate rooms.
-
+**Merge.** If the residents live together again, they can compare both versions with the last one they shared.Then a spatial *merge conflict* comes out. 
 ### 04 · The threshold of an acceptable presence
 
 A housemate can leave the room. What happens when the housemate *is* the room?
@@ -170,11 +169,11 @@ If a house had experiences of its own, moving might become a form of transplanta
 
 #### 共享記憶的分支、演化與合併
 
-**建立分支（Fork）**　兩人合住十年後，其中一人搬走。雙方同意共享的生活記憶，各自複製一份，私人設定則各自保留。從這一天起，兩個家擁有同一段過去。
+**建立分支（Fork）**　兩人合住十年後，其中一人搬走。雙方各自複製一份共享的生活記憶，私人設定各自保留。
 
-**分別演化（Divergence）**　兩個家都記得窗邊那張長枱，從前兩人每天在那裏吃早餐。又過了十年，其中一張枱逐漸長成一座迎着晨光的固定工作枱，另一張則在早餐後摺進牆裏，騰出地方做運動。兩份記憶各自隨住客的生活而演變。
+**分別演化（Divergence）**　又過了十年，兩份記憶各自隨住客的生活而演變。
 
-**重新合併（Merge）**　假如兩人再次同住，可以把兩個版本與當年最後一份共同記憶放在一起比較。兩人依然喜歡清晨的陽光，但同一片窗前空間，既要放置固定工作枱，又要保持空曠，便出現了空間上的「合併衝突」（Merge Conflict）。住客可以選擇一張沿窗移動的工作枱，也可以讓兩種習慣各自在不同房間延續。
+**重新合併（Merge）**　假如兩人再次同住，可以把兩個版本與當年最後一份共同記憶放在一起比較，这时便会出現空間上的「合併衝突」（Merge Conflict）
 
 ### 04 · 房子聰明到甚麼程度，會令人不自在？
 
