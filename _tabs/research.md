@@ -50,9 +50,15 @@ Architectural thought experiments that start by changing one assumption about ho
 
 從改寫一項建築設計的既有前提出發，推演人與空間可能發展出的關係。
 
-**[001 · Home on a USB Drive / 把家裝進 USB 手指](/research/home-on-a-usb-drive/)**  
-What if the building stayed behind, but the home moved with its occupant?  
-假如建築留在原地，家卻可以跟着住客搬走，下一個空間會如何重組？
+### [001 · Living Buildings, Portable Homes / 有生命的建築，可以帶走的家](/research/home-on-a-usb-drive/)
+
+**I · [The Living Building](/research/home-on-a-usb-drive/#living-building) / [有生命的建築](/research/home-on-a-usb-drive/#living-zh)**  
+How could a building grow, sense and repair itself? How much autonomy would residents welcome?  
+建築如何生長、感知和自我修復？住客願意與多有主見的房子共同生活？
+
+**II · [The Building You Can Take with You](/research/home-on-a-usb-drive/#portable-home) / [可以「帶走」的建築](/research/home-on-a-usb-drive/#portable-zh)**  
+Could a home travel on a USB drive and take shape again in a different building?  
+假如把家裝進 USB 手指，它能否在另一棟建築裏重新成形？
 
 ## Publications & Intellectual Property / 學術成果與知識產權
 
