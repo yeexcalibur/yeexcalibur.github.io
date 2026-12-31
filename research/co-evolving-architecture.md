@@ -2,7 +2,7 @@
 layout: yee-page
 title: "Co-evolving Architecture: Commercial & Social Value Analysis and Concept"
 permalink: /research/co-evolving-architecture/
-description: "Yee Hsu's personal analysis and concept for the reciprocal evolution of architecture and robotics, ageing in place, product-led innovation and shared social and commercial value."
+description: "Yee Hsu proposes linking decades of home improvements with successive generations of robots so that commercial growth can help more households improve their living conditions."
 ---
 
 [← Research / 研究]({{ '/tabs/research/#commercial-social-value' | relative_url }})
@@ -11,17 +11,29 @@ description: "Yee Hsu's personal analysis and concept for the reciprocal evoluti
 
 **Yee Hsu (Yi Xu) · December 2026 / 2026 年 12 月**
 
-*Personal analysis and concept · 個人分析及構思*
+### 核心構想 / A positive feedback loop between social and commercial value
 
-This is my own exploration of the social and commercial implications of human–machine–environment compatibility, informed by architectural practice and my ongoing research interests. It is a proposed direction for interdisciplinary collaboration and future investigation, not a completed empirical study or an established business model.
+**我的目標是普遍提升人居環境，讓不同收入、不同身體能力的人，都有機會在家中過得更舒適、更自主。** 我希望透過改變商業模式推動社會變革。住宅的使用期長達數十年，一次改造若能兼容多代機械人，便有機會帶動長期的添置與換代需求。反過來，機械人銷售網絡也能將兼容性改造推廣至更多家庭。住客從中受益，進一步帶動產品銷售、設計、製造及改造工程，讓改善人居環境與經濟發展相互促進，形成**商業與社會價值的正反饋循環**。
 
-這是我基於建築實踐及目前研究興趣，對人–機–環境兼容性背後的社會與商業價值所作的個人分析及構思。它提出未來跨學科合作與研究的可能方向，並非已完成的實證研究或經驗證的商業模式。
+**My goal is to improve living conditions for people across a wide range of incomes and physical abilities, so that more of us can live comfortably and independently at home.** I want to drive social change through a new business model. A home can last for decades. A renovation that works with successive generations of robots could encourage households to buy and upgrade devices over time. In turn, robotics companies could bring home adaptations to more households through their sales networks. When residents see the benefits, renewed demand for products, design, manufacturing and renovation can create a **positive feedback loop between better living conditions and economic growth**.
 
-**Central proposition / 核心構想**
+![Over decades, adaptable homes support successive robot purchases. Sales expand retrofits, and benefits to residents encourage further adoption. 住宅的長期適配帶動機械人換代，銷售擴大改造，住客受益再帶動採用。]({{ '/assets/research/co-evolving/value-cycle.svg' | relative_url }})
 
-Architecture and robotics can both be independently valuable, continuously evolving products. Their compatibility can make each more useful, create recurring opportunities for both industries, and support people in adapting their homes as their abilities and needs change.
+*Figure 1. How commercial and social value could reinforce each other. Concept by Yee Hsu. Analytical diagram produced by GPT. / 圖 1　商業與社會價值如何相互促進。構思：Yee Hsu。本分析圖由 GPT 製作。*
 
-建築與機械人可以各自成為具有獨立價值、持續演化的產品。兩者的兼容性既能提升彼此的使用價值，也能為雙方產業創造持續發展的機會，讓住客因應自身能力與需求的變化，逐步升級居住環境。
+**建築如何帶動機械人業務？** 我構思把首次住宅改造與機械人銷售結合，在設計之初便為日後升級預留空間。住客添置或更換設備時，仍能沿用原有改造。這份長期價值讓住客有理由繼續選購兼容的產品，也讓機械人企業有機會與客戶維持多年的關係。
+
+**How can buildings sustain a market for robotics?** I propose pairing the initial robot purchase with a home retrofit designed for future upgrades. Residents could retain those improvements as they add or replace devices. That continuity gives them a reason to buy compatible products again and gives robotics companies a way to build lasting customer relationships.
+
+**機械人業務又如何擴大住宅改造？** 如果選購機械人時一併考慮住宅是否合用，銷售與換代便能把兼容性改造帶進更多家庭。每戶往後或只需小幅改動，但許多家庭的需求加起來，就可能促使建築企業開發能在不同住宅採用、價格更容易負擔的改造產品。更多人因而有機會改善居住環境，改造後的住宅也能容納更多種類的機械人。
+
+**How can robotics bring home improvements to more households?** If checking the fit of a home becomes part of buying a robot, each sale or upgrade could introduce a household to practical adaptations. Later changes may be small in each home. Across many homes, that demand could justify investing in affordable building products that can be installed repeatedly. More households could then improve their living conditions, and more homes could accommodate a wider range of robots.
+
+**如何判斷這個循環是否奏效？** 設計、製造及改造工程有沒有帶動經濟活動？不同收入的家庭當中，又有多少真正負擔得起這些改造，並因此更容易在家中完成日常活動？
+
+**How would I know if the loop works?** I would look at the economic activity generated in design, manufacturing and renovation alongside the number of households across income groups that can afford the improvements and find daily tasks easier as a result.
+
+*Personal analysis and proposal based on my architectural practice. The effects on households and businesses remain to be tested. / 這是我從建築實踐出發的個人分析及構思，對住客及企業的實際影響仍有待驗證。*
 
 ## 1 · Motivation: existing buildings and changing needs / 構思起點：既有建築與變化中的需求
 
@@ -59,7 +71,7 @@ I am interested in assessing compatibility as a relationship between all three e
 
 ![Conceptual diagram showing reciprocal relations between human capabilities, assistive technologies and built environments.]({{ '/assets/research/co-evolving/compatibility.svg' | relative_url }})
 
-*Figure 1. Human–machine–environment compatibility. Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 1　人–機–環境兼容性。構思：Yee Hsu；本分析圖由 GPT 製作。*
+*Figure 2. Human–machine–environment compatibility. Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 2　人–機–環境兼容性。構思：Yee Hsu；本分析圖由 GPT 製作。*
 
 ## 4 · Reciprocal evolution of architecture and robotics / 建築與機械人的雙向演化
 
@@ -77,7 +89,7 @@ The aim is not simply a robot-ready home; it is an environment that can keep evo
 
 ![Conceptual timeline showing independent architecture and robotics updates, and opportunities for reciprocal improvement.]({{ '/assets/research/co-evolving/evolution.svg' | relative_url }})
 
-*Figure 2. Independent upgrade cycles and reciprocal innovation (illustrative, not measured). Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 2　獨立的升級周期與雙向創新（概念示意，非實測數據）。構思：Yee Hsu；本分析圖由 GPT 製作。*
+*Figure 3. Independent upgrade cycles and reciprocal innovation (illustrative, not measured). Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 3　獨立的升級周期與雙向創新（概念示意，非實測數據）。構思：Yee Hsu；本分析圖由 GPT 製作。*
 
 ## 5 · Lifecycle-oriented, incremental upgrades / 全生命周期與漸進式改造
 
@@ -95,7 +107,7 @@ The long-term proposition is to make environmental upgrading a normal considerat
 
 ![Three illustrative dwelling plans with successive local upgrades and reserved future adaptation zones.]({{ '/assets/research/co-evolving/incremental.svg' | relative_url }})
 
-*Figure 3. A staged home retrofit with future capacity reserved (schematic, not a construction proposal). Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 3　預留未來適配條件的階段性住宅改造（概念示意，非施工方案）。構思：Yee Hsu；本分析圖由 GPT 製作。*
+*Figure 4. A staged home retrofit with future capacity reserved (schematic, not a construction proposal). Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 4　預留未來適配條件的階段性住宅改造（概念示意，非施工方案）。構思：Yee Hsu；本分析圖由 GPT 製作。*
 
 ## 6 · From services to products / 從服務導向到產品導向
 
@@ -128,22 +140,24 @@ Different levels of demand can support different product pathways: affordable, s
 
 不同層級的需求亦可形成不同的產品路徑：為普通家庭提供可負擔、可複製的標準化方案，為高資產淨值客戶提供更深入整合及個人化的升級方案。前者有望擴大應用規模與可及性，後者則可能為高附加值創新提供經濟動力。這一差異化模式仍有待驗證。
 
-The proposed win-win mechanism aligns long-term user benefit with the independent growth of both industries. Commercial sustainability is meaningful insofar as it helps useful innovation reach more people and continue to improve.
+Consider a household that widens a doorway so a mobile robot can pass. The wider opening may also make it easier for someone using a walker to move between rooms, even on days when the robot stays docked. If the next device can use that same opening, the household keeps the benefit of its first investment. A later purchase may call for a small change elsewhere. Across many homes, those small jobs could support a market for architectural upgrades in their own right.
 
-多方共贏（Win-win）的核心，是令住客的長期利益與兩個產業各自的發展形成正向關係。商業可持續性的意義，在於讓真正有用的創新有條件持續改善並惠及更多人士。
+以一道門為例，住客為了讓移動機械人通過而擴闊門口。即使機械人整天停在充電座，使用助行器的家人也可能因此更容易進出房間。如果下一代設備仍能通過這道門，第一次改造的價值就得以保留。下次添置設備時，住客或只需改動家中另一處。當許多家庭都有這類局部需求，建築改造本身就有機會形成持續的市場。
 
 ![Conceptual stakeholder diagram showing users, architecture industry, robotics industry and wider social value.]({{ '/assets/research/co-evolving/shared-value.svg' | relative_url }})
 
-*Figure 4. Proposed shared-value ecosystem. Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 4　多方共贏的產業生態構想。構思：Yee Hsu；本分析圖由 GPT 製作。*
+*Figure 5. Proposed shared-value ecosystem. Concept by Yee Hsu; analytical diagram produced by GPT. / 圖 5　多方共贏的產業生態構想。構思：Yee Hsu；本分析圖由 GPT 製作。*
 
 ## 8 · Questions for future investigation / 有待進一步研究的問題
 
+- **Reach:** as robot sales grow, do more households across income groups gain access to useful home improvements? Do those benefits influence later purchases and investment in more affordable designs?
 - **Compatibility:** how can changing human capabilities, assistive technologies and existing environments be evaluated together for everyday tasks?
 - **Incremental design:** which improvements should be made now, and what future upgrade capacity should be reserved?
 - **Productisation:** which needs are sufficiently common for repeatable products, and where is individual professional judgement indispensable?
 - **Value over time:** how do lifecycle costs, reuse of prior improvements, user autonomy, acceptance, willingness to pay and repeat purchasing vary across different circumstances?
 - **Scale and implementation:** how can different income groups benefit, and how can architectural and robotic innovation sustain one another without sacrificing safety, affordability or consumer choice?
 
+- **普及程度**　隨着機械人銷量增加，不同收入群體中，能夠實際改善居住環境的家庭有否增加？住客得到的好處會否影響日後的購買決定，並促使企業投資開發更易負擔的方案？
 - **兼容性：** 如何針對日常活動，綜合評估人體能力變化、輔助技術與既有建築環境？
 - **漸進式設計：** 哪些改善應在當前完成？哪些未來升級條件應提前預留？
 - **產品化：** 哪些共通需求適合轉化為可複製的產品？哪些仍需個別專業判斷？

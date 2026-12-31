@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="586" viewBox="0 0 840 586" role="img" aria-labelledby="title desc">
+<title id="title">A positive feedback loop between commercial and social value</title>
+<desc id="desc">Over decades, adaptable housing can sustain repeat robot purchases. Device sales bring retrofits to more households. Everyday benefits encourage adoption and further investment in adaptable housing.</desc>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.6" markerHeight="5.6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#a95e50"/></marker></defs>
+<rect width="840" height="586" fill="#fffaf5" rx="16"/>
+<g font-family="Arial, 'PingFang HK', 'Microsoft JhengHei', 'Noto Sans CJK HK', sans-serif" text-anchor="middle">
+<g transform="translate(420 54)">
+<text x="0" y="0" font-size="23" font-weight="700" fill="#345f57">住宅可使用數十年</text><text x="0" y="32" font-size="21" font-weight="400" fill="#453b36">Home improvements last</text><text x="0" y="58" font-size="21" font-weight="400" fill="#453b36">across generations of robots</text></g>
+<path d="M585 80 Q700 101 702 201" fill="none" stroke="#a95e50" stroke-width="3.5" marker-end="url(#arr)" />
+<g transform="translate(700 245)">
+<text x="0" y="0" font-size="23" font-weight="700" fill="#8e483c">住客添置及更換機械人</text><text x="0" y="32" font-size="21" font-weight="400" fill="#453b36">Residents buy new</text><text x="0" y="58" font-size="21" font-weight="400" fill="#453b36">compatible robots</text></g>
+<path d="M702 333 Q699 435 587 451" fill="none" stroke="#a95e50" stroke-width="3.5" marker-end="url(#arr)" />
+<g transform="translate(420 441)">
+<text x="0" y="0" font-size="23" font-weight="700" fill="#8e483c">機械人銷售帶動更多住宅改造</text><text x="0" y="32" font-size="21" font-weight="400" fill="#453b36">Robot sales bring retrofits</text><text x="0" y="58" font-size="21" font-weight="400" fill="#453b36">to more households</text></g>
+<path d="M255 451 Q141 434 138 333" fill="none" stroke="#a95e50" stroke-width="3.5" marker-end="url(#arr)" />
+<g transform="translate(140 245)">
+<text x="0" y="0" font-size="23" font-weight="700" fill="#345f57">生活改善帶動新需求</text><text x="0" y="32" font-size="21" font-weight="400" fill="#453b36">Everyday gains spur</text><text x="0" y="58" font-size="21" font-weight="400" fill="#453b36">further demand</text></g>
+<path d="M138 201 Q140 100 255 80" fill="none" stroke="#a95e50" stroke-width="3.5" marker-end="url(#arr)" />
+<circle cx="420" cy="267" r="127" fill="#f6e4d5"/>
+<path d="M390 212l30-23 30 23M397 208v23h46v-23M413 231v-16h14v16" stroke="#97584b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text x="420" y="270" font-size="25" font-weight="700" fill="#453b36">普遍改善人居環境</text><text x="420" y="307" font-size="22" font-weight="700" fill="#453b36">Better homes for</text><text x="420" y="334" font-size="22" font-weight="700" fill="#453b36">more people</text>
+<path d="M30 536H810" stroke="#dfcdc4"/>
+<text x="420" y="565" font-size="17" font-weight="400" fill="#65534c">Concept by Yee Hsu   ·   本分析圖由 GPT 製作   ·   Diagram by GPT</text>
+</g></svg>

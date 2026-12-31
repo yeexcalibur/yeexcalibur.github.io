@@ -52,9 +52,9 @@ Assistive technologies change the relationship between human capabilities and th
 
 *Personal analysis and concept by Yee Hsu / Yee Hsu 的個人分析及構思*
 
-From ageing in place to the reciprocal evolution of architecture and robotics: an exploration of incremental environmental upgrades, product-led innovation, customer retention and a potential win-win ecosystem for users and both industries.
+My goal is to improve living conditions for more households by changing how home improvements and robotics are sold together. Over decades, an adaptable home could support several generations of robots. In turn, robot sales could bring compatible retrofits to more homes. When residents benefit, repeat demand could sustain both industries and extend those benefits to more people.
 
-從原居安老出發，探討建築與機械人的雙向演化、漸進式環境升級、產品導向創新、用戶黏性，以及住客與兩個產業的多方共贏機制。這是與上述研究相關的構思及價值分析，並非已完成的實證研究。
+我希望以商業模式的變革推動社會變革，讓人居環境得到普遍改善。住宅長達數十年的使用期可以帶動多代機械人的銷售與升級，機械人業務的發展又可以把兼容性改造帶進更多家庭。住客受益後產生的持續需求，有望推動兩個產業發展，讓更多人受惠，形成商業與社會價值的正反饋循環。
 
 <a id="speculative-design"></a>
 
