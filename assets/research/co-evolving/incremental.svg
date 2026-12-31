@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Incremental architectural upgrades</title><desc id="desc">Three schematic plans retain an initial route, use a reserved bathroom zone and later adapt a furnishing zone.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#986f62"/></marker><pattern id="reserve" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M-2 2L2 -2M0 9L9 0M7 11L11 7" stroke="#78978f" stroke-width="1.1" opacity=".5"/></pattern></defs>
+<rect width="960" height="500" rx="18" fill="#fffaf5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#38312e">
+<text x="32" y="43" font-size="28" font-weight="700" text-anchor="start" fill="#38312e">Reserve capacity, then upgrade in stages</text>
+<text x="160" y="87" font-size="23" font-weight="700" text-anchor="middle" fill="#38312e">Initial retrofit</text><text x="480" y="87" font-size="23" font-weight="700" text-anchor="middle" fill="#38312e">Local upgrade</text><text x="800" y="87" font-size="23" font-weight="700" text-anchor="middle" fill="#38312e">Further change</text>
+<g>
+<rect x="30" y="124" width="260" height="190" rx="2" fill="#fff" stroke="#38312e" stroke-width="3"/>
+<rect x="36" y="204" width="248" height="48" rx="3" fill="#f6ded0"/>
+<rect x="200" y="131" width="83" height="65" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 4"/>
+<rect x="37" y="258" width="95" height="49" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 4"/>
+
+
+<path d="M30 201H134M169 201H290M195 124V201M30 255H140M175 255H290M139 255V314" stroke="#38312e" stroke-width="3" fill="none"/>
+<path d="M44 229H272" stroke="#B77466" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<text x="105" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#38312e">Living</text>
+<text x="241" y="167" font-size="17" font-weight="500" text-anchor="middle" fill="#507b74">Reserve</text>
+<text x="84" y="288" font-size="16" font-weight="500" text-anchor="middle" fill="#507b74">Reserve</text>
+<text x="220" y="289" font-size="17" font-weight="400" text-anchor="middle" fill="#38312e">Bedroom</text>
+</g><g>
+<rect x="350" y="124" width="260" height="190" rx="2" fill="#fff" stroke="#38312e" stroke-width="3"/>
+<rect x="356" y="204" width="248" height="48" rx="3" fill="#f6ded0"/>
+<rect x="520" y="131" width="83" height="65" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 4"/>
+<rect x="357" y="258" width="95" height="49" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 4"/>
+<rect x="520" y="131" width="83" height="65" fill="#E2B59A" opacity=".95"/><rect x="553" y="137" width="43" height="21" fill="#fffaf5" stroke="#986f62"/><path d="M560 172h31" stroke="#B77466" stroke-width="4"/>
+
+<path d="M350 201H454M489 201H610M515 124V201M350 255H460M495 255H610M459 255V314" stroke="#38312e" stroke-width="3" fill="none"/>
+<path d="M364 229H592" stroke="#B77466" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<text x="425" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#38312e">Living</text>
+<text x="561" y="189" font-size="16" font-weight="500" text-anchor="middle" fill="#38312e">Bath</text>
+<text x="404" y="288" font-size="16" font-weight="500" text-anchor="middle" fill="#507b74">Reserve</text>
+<text x="540" y="289" font-size="17" font-weight="400" text-anchor="middle" fill="#38312e">Bedroom</text>
+</g><g>
+<rect x="670" y="124" width="260" height="190" rx="2" fill="#fff" stroke="#38312e" stroke-width="3"/>
+<rect x="676" y="204" width="248" height="48" rx="3" fill="#f6ded0"/>
+<rect x="840" y="131" width="83" height="65" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 4"/>
+<rect x="677" y="258" width="95" height="49" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 4"/>
+<rect x="840" y="131" width="83" height="65" fill="#f6ded0" opacity=".95"/><rect x="873" y="137" width="43" height="21" fill="#fffaf5" stroke="#986f62"/><path d="M880 172h31" stroke="#B77466" stroke-width="4"/>
+<rect x="677" y="258" width="95" height="49" fill="#E2B59A" opacity=".95"/><rect x="687" y="266" width="59" height="27" rx="3" fill="#fffaf5" stroke="#986f62"/>
+<path d="M670 201H774M809 201H930M835 124V201M670 255H780M815 255H930M779 255V314" stroke="#38312e" stroke-width="3" fill="none"/>
+<path d="M684 229H912" stroke="#B77466" stroke-width="3" fill="none" stroke-dasharray="7 5"/>
+<text x="745" y="167" font-size="18" font-weight="400" text-anchor="middle" fill="#38312e">Living</text>
+<text x="881" y="189" font-size="16" font-weight="500" text-anchor="middle" fill="#38312e">Bath</text>
+
+<text x="860" y="289" font-size="17" font-weight="400" text-anchor="middle" fill="#38312e">Bedroom</text>
+</g>
+<path d="M298 218H341" fill="none" stroke="#986f62" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" /><path d="M618 218H661" fill="none" stroke="#986f62" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)" />
+<text x="160" y="346" font-size="19" font-weight="600" text-anchor="middle" fill="#38312e">Clear route first</text><text x="480" y="346" font-size="19" font-weight="600" text-anchor="middle" fill="#38312e">Adapt bathroom</text><text x="800" y="346" font-size="19" font-weight="600" text-anchor="middle" fill="#38312e">Adapt furniture zone</text>
+<rect x="48" y="388" width="28" height="20" fill="#f6ded0" stroke="#B77466"/><text x="84" y="404" font-size="18" font-weight="400" text-anchor="start" fill="#38312e">Retained improvement</text>
+<rect x="363" y="388" width="28" height="20" fill="#E2B59A" stroke="#B77466"/><text x="399" y="404" font-size="18" font-weight="400" text-anchor="start" fill="#38312e">New local upgrade</text>
+<rect x="658" y="388" width="28" height="20" fill="url(#reserve)" stroke="#78978f" stroke-dasharray="5 3"/><text x="694" y="404" font-size="18" font-weight="400" text-anchor="start" fill="#38312e">Reserved capacity</text>
+<path d="M32 454H928" stroke="#dfcdc4"/><text x="32" y="480" font-size="16" font-weight="400" text-anchor="start" fill="#695952">Concept: Yee Hsu  |  Analytical diagram produced by GPT</text></g></svg>

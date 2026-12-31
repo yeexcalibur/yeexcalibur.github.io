@@ -14,7 +14,7 @@ This website brings together my professional work, research, handwork and contin
 這裏匯集了我的專業實踐、研究、手工作品以及持續進行的動物救助行動。
 
 - **[About](/tabs/about/)** — Education, professional experience and academic activities / 教育、工作經歷與學術活動
-- **[Research](/tabs/research/)** — Human–environment and human–machine–environment compatibility / 人–環境與人–機–環境兼容性研究
+- **[Research](/tabs/research/)** — Human–environment and human–machine–environment compatibility, plus my [commercial and social value analysis and concept]({{ '/research/co-evolving-architecture/' | relative_url }}) / 人–環境與人–機–環境兼容性研究，以及個人[商業與社會價值分析及構思]({{ '/research/co-evolving-architecture/' | relative_url }})
 - **[Portfolio](/tabs/portfolio/)** — Selected projects from my professional practice / 專業實踐中的精選項目
 - **[Handwork](/tabs/handwork/)** — Selected sketches, models, surveys and full-scale construction / 速寫、模型、測繪與實體建造
 - **[Ongoing](/tabs/ongoing/)** — Long-term personal initiatives beyond my professional work / 工作之外的長期行動

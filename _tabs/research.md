@@ -32,6 +32,8 @@ How can existing environments better accommodate the ways people move, perceive,
 
 案例來自建築實踐。
 
+<a id="human-machine-environment"></a>
+
 ## Human–Machine–Environment Compatibility / 人–機–環境兼容性
 
 *Research in progress / 進行中的研究方向*
@@ -41,6 +43,18 @@ Assistive technologies change the relationship between human capabilities and th
 目前探索人、輔助技術與建成環境之間的相互關係，關注不同能力的人士如何借助輔助技術在既有環境中更獨立、更安全地活動，以及環境適配與技術選擇如何相互影響。
 
 **Areas of interest / 關注方向:** human mobility · assistive technologies · environmental adaptation · accessibility assessment
+
+<a id="commercial-social-value"></a>
+
+## Commercial & Social Value Analysis and Concept / 商業與社會價值分析及構思
+
+### [Co-evolving Architecture / 協同演化的建築]({{ '/research/co-evolving-architecture/' | relative_url }})
+
+*Personal analysis and concept by Yee Hsu / Yee Hsu 的個人分析及構思*
+
+From ageing in place to the reciprocal evolution of architecture and robotics: an exploration of incremental environmental upgrades, product-led innovation, customer retention and a potential win-win ecosystem for users and both industries.
+
+從原居安老出發，探討建築與機械人的雙向演化、漸進式環境升級、產品導向創新、用戶黏性，以及住客與兩個產業的多方共贏機制。這是與上述研究相關的構思及價值分析，並非已完成的實證研究。
 
 <a id="speculative-design"></a>
 
