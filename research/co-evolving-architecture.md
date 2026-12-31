@@ -13,27 +13,26 @@ description: "Yee Hsu proposes linking decades of home improvements with success
 
 ### 核心構想 / A positive feedback loop between social and commercial value
 
-**我的目標是普遍提升人居環境，讓不同收入、不同身體能力的人，都有機會在家中過得更舒適、更自主。** 我希望透過改變商業模式推動社會變革。住宅的使用期長達數十年，一次改造若能兼容多代機械人，便有機會帶動長期的添置與換代需求。反過來，機械人銷售網絡也能將兼容性改造推廣至更多家庭。住客從中受益，進一步帶動產品銷售、設計、製造及改造工程，讓改善人居環境與經濟發展相互促進，形成**商業與社會價值的正反饋循環**。
+**我的目標是普遍提升人居環境，讓不同收入、不同身體能力的人，都有機會在家中過得更舒適、更自主。** 我希望透過改變商業模式推動社會變革。建築的使用期長達數十年，一次改造若能兼容多代機械人，便有機會帶動長期的添置與換代需求。反過來，機械人銷售網絡也能將兼容性改造推廣至更多家庭。使用者從中受益，進一步帶動產品銷售、設計、製造及改造工程，讓改善人居環境與經濟發展相互促進，形成**商業與社會價值的正反饋循環**。
 
-**My goal is to improve living conditions for people across a wide range of incomes and physical abilities, so that more of us can live comfortably and independently at home.** I want to drive social change through a new business model. A home can last for decades. A renovation that works with successive generations of robots could encourage households to buy and upgrade devices over time. In turn, robotics companies could bring home adaptations to more households through their sales networks. When residents see the benefits, renewed demand for products, design, manufacturing and renovation can create a **positive feedback loop between better living conditions and economic growth**.
+**My goal is to improve living conditions for people across a wide range of incomes and physical abilities, so that more of us can live comfortably and independently at home.** I want to drive social change through a new business model. A building can last for decades. A renovation that works with successive generations of robots could encourage households to buy and upgrade devices over time. In turn, robotics companies could bring home adaptations to more households through their sales networks. When users see the benefits, renewed demand for products, design, manufacturing and renovation can create a **positive feedback loop between better living conditions and economic growth**.
 
-![Over decades, adaptable homes support successive robot purchases. Sales expand retrofits, and benefits to residents encourage further adoption. 住宅的長期適配帶動機械人換代，銷售擴大改造，住客受益再帶動採用。]({{ '/assets/research/co-evolving/value-cycle.svg' | relative_url }})
+![Over decades, adaptable buildings support successive robot purchases. Sales expand retrofits, and benefits to users encourage further adoption. 建築的長期適配帶動機械人換代，銷售擴大改造，使用者受益再帶動採用。]({{ '/assets/research/co-evolving/value-cycle.svg' | relative_url }})
 
 *Figure 1. How commercial and social value could reinforce each other. Concept by Yee Hsu. Analytical diagram produced by GPT. / 圖 1　商業與社會價值如何相互促進。構思：Yee Hsu。本分析圖由 GPT 製作。*
 
-**建築如何帶動機械人業務？** 我構思把首次住宅改造與機械人銷售結合，在設計之初便為日後升級預留空間。住客添置或更換設備時，仍能沿用原有改造。這份長期價值讓住客有理由繼續選購兼容的產品，也讓機械人企業有機會與客戶維持多年的關係。
+**建築如何帶動機械人業務？** 我構思把首次建築改造與機械人銷售結合，在設計之初便為日後升級預留空間。使用者添置或更換設備時，仍能沿用原有改造。這份長期價值讓使用者有理由繼續選購兼容的產品，也讓機械人企業有機會與客戶維持多年的關係。
 
-**How can buildings sustain a market for robotics?** I propose pairing the initial robot purchase with a home retrofit designed for future upgrades. Residents could retain those improvements as they add or replace devices. That continuity gives them a reason to buy compatible products again and gives robotics companies a way to build lasting customer relationships.
+**How can buildings sustain a market for robotics?** I propose pairing the initial robot purchase with a building retrofit designed for future upgrades. Users could retain those improvements as they add or replace devices. That continuity gives them a reason to buy compatible products again and gives robotics companies a way to build lasting customer relationships.
 
-**機械人業務又如何擴大住宅改造？** 如果選購機械人時一併考慮住宅是否合用，銷售與換代便能把兼容性改造帶進更多家庭。每戶往後或只需小幅改動，但許多家庭的需求加起來，就可能促使建築企業開發能在不同住宅採用、價格更容易負擔的改造產品。更多人因而有機會改善居住環境，改造後的住宅也能容納更多種類的機械人。
+**機械人業務又如何擴大建築改造？** 如果選購機械人時一併考慮建築是否合用，銷售與換代便能把兼容性改造帶進更多公司或家庭。以住宅舉例，每戶往後或只需小幅改動，但許多家庭的需求加起來，就可能促使建築企業開發能在不同住宅採用、價格更容易負擔的改造產品。更多人因而有機會改善居住環境，改造後的住宅也能容納更多種類的機械人。
 
-**How can robotics bring home improvements to more households?** If checking the fit of a home becomes part of buying a robot, each sale or upgrade could introduce a household to practical adaptations. Later changes may be small in each home. Across many homes, that demand could justify investing in affordable building products that can be installed repeatedly. More households could then improve their living conditions, and more homes could accommodate a wider range of robots.
+**How can robotics bring home improvements to more buildings?** If checking the fit of a building becomes part of buying a robot, each sale or upgrade could introduce a user to practical compatibility adaptations. Later changes may be small for each company or home. Taking residential buildings as an instance, across many homes, that collective demand could justify investing in affordable building products that can be deployed across different dwellings. More households could then improve their living conditions, and more homes could accommodate a wider range of robots.
 
 **如何判斷這個循環是否奏效？** 設計、製造及改造工程有沒有帶動經濟活動？不同收入的家庭當中，又有多少真正負擔得起這些改造，並因此更容易在家中完成日常活動？
 
 **How would I know if the loop works?** I would look at the economic activity generated in design, manufacturing and renovation alongside the number of households across income groups that can afford the improvements and find daily tasks easier as a result.
 
-*Personal analysis and proposal based on my architectural practice. The effects on households and businesses remain to be tested. / 這是我從建築實踐出發的個人分析及構思，對住客及企業的實際影響仍有待驗證。*
 
 ## 1 · Motivation: existing buildings and changing needs / 構思起點：既有建築與變化中的需求
 
@@ -164,19 +163,15 @@ Consider a household that widens a doorway so a mobile robot can pass. The wider
 - **長期價值：** 不同情境下，全生命周期成本、既有投入的重用、住客自主性、接受程度、支付意願與復購行為有何差異？
 - **規模化與實施：** 如何讓不同收入群體受益，並在不犧牲安全性、可負擔性與消費者選擇的前提下，使建築與機械人創新相互促進？
 
-These questions connect technical compatibility assessment, virtual experiments, prototype development and economic evaluation. The proposed benefits and market mechanisms remain open to testing.
-
-上述問題將技術兼容性評估、虛擬實驗、原型開發及經濟性評估相互連結；潛在效益與市場機制均有待驗證。
-
 ## 9 · Interdisciplinary and industry collaboration / 跨學科與產業合作
 
 The concept is a reason for me to look beyond conventional architectural practice, not a predetermined plan to start a company. Architecture contributes spatial knowledge, design judgement and practical understanding of construction. Robotics, engineering, computing, human–machine interaction and product development contribute complementary methods and capabilities.
 
-I am interested in collaboration with researchers, engineers, designers and industry partners who want to explore both the technical and societal consequences of these ideas. Research, joint development, technology transfer and entrepreneurial collaboration are all possible pathways, depending on the evidence and opportunities that emerge.
+I am interested in collaboration with researchers, engineers, designers and industry partners who want to explore both the technical and societal consequences of these ideas. 
 
 這項構思是我希望超越傳統建築實踐、開展跨學科探索的原因之一，並不是既定的創業計劃。建築專業提供空間知識、設計判斷及工程實踐經驗；機械人學、工程、計算科學、人機交互及產品研發則提供互補的方法與能力。
 
-我希望與有興趣探索這些技術及社會影響的研究者、工程師、設計師及產業夥伴合作。未來研究、共同開發、技術轉化或創業合作均是可能的路徑，具體形式取決於研究證據與合作機會。
+我希望與有興趣探索這些技術及社會影響的研究者、工程師、設計師及產業夥伴合作。
 
 ---
 
